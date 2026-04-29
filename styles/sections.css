@@ -1,0 +1,12 @@
+#featured {
+  img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  img:hover {
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+  }
+}
